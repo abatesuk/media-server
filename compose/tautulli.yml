@@ -13,7 +13,7 @@ services:
       - "8181:8181"
     volumes:
       - $DATADIR/tautulli/config:/config
-      - $DATADIR/plex/config/Library/Application Support/Plex Media Server/Logs:/logs:ro # For tautulli Plex log viewer
+      - "$DATADIR/plex/config/Library/Application Support/Plex Media Server/Logs:/logs:ro" # For tautulli Plex log viewer
     environment:
       TZ: $TZ
       PUID: $PUID
