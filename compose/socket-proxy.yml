@@ -9,8 +9,7 @@ services:
     networks:
       socket_proxy:
         ipv4_address: 192.168.91.254
-    ports:
-      - "2375:2375"
+    # No public ports exposed to prevent unauthorized socket proxy access outside the secure internal networks.
     volumes:
       - "/var/run/docker.sock:/var/run/docker.sock"
     environment:

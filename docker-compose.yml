@@ -52,7 +52,6 @@ include:
   - compose/ombi.yml
   - compose/adguardhome.yml
   ##- compose/certdumper.yml
-  - compose/adguardhome.yml
   - compose/watchtower.yml
   - compose/crowdsec.yml
   - compose/traefik-bouncer.yml
